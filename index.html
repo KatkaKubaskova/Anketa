@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anketa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="survey">
+  <h1>Anketa</h1>
+
+  <p>Vyplňte krátkou anketu o učení frontend vývoje.</p>
+
+  <form id="survey-form">
+    <label for="name-input">Jak se jmenujete?</label>
+    <input 
+      id="name-input" 
+      type="text" 
+      placeholder="Vaše jméno" 
+      required
+    >
+
+    <label for="topic-input">Jaké téma vás nejvíc baví?</label>
+    <input 
+      id="topic-input" 
+      type="text" 
+      placeholder="Např. HTML, CSS, JavaScript" 
+      required
+    >
+
+    <label for="difficulty-input">Co vám přijde nejtěžší?</label>
+    <input 
+      id="difficulty-input" 
+      type="text" 
+      placeholder="Např. funkce, formuláře, CSS" 
+      required
+    >
+
+    <button type="submit">Odeslat odpovědi</button>
+  </form>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: #eef2ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.survey {
+  width: 100%;
+  max-width: 430px;
+  background: white;
+  padding: 32px;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  text-align: center;
+}
+
+.survey h1 {
+  margin-top: 0;
+  color: #312e81;
+  font-size: 32px;
+}
+
+.survey p {
+  color: #555;
+  line-height: 1.5;
+}
+
+#survey-form {
+  margin-top: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#answer-input {
+  padding: 14px 16px;
+  border: 2px solid #c7d2fe;
+  border-radius: 12px;
+  font-size: 16px;
+  outline: none;
+}
+
+#answer-input:focus {
+  border-color: #6366f1;
+}
+
+button {
+  padding: 14px 18px;
+  border: none;
+  border-radius: 12px;
+  background: #6366f1;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #4f46e5;
+}
+
+strong {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 18px;
+  background: #eef2ff;
+  color: #312e81;
+  border-radius: 12px;
+  font-size: 20px;
+}
